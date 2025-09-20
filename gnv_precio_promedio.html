@@ -1,0 +1,1345 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Actividad 2 - Corte 2 &#8212; My sample book</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'gnv_precio_promedio';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Welcome to your Jupyter Book" href="intro.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="My sample book - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="My sample book - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Welcome to your Jupyter Book
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#"><strong>Actividad 2 - Corte 2</strong></a></li>
+
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fgnv_precio_promedio.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/gnv_precio_promedio.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Actividad 2 - Corte 2</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#"><strong>Actividad 2 - Corte 2</strong></a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#union-de-los-datasets"><strong>UNIÓN DE LOS DATASETS</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#g1-precio-promedio-del-gnv-en-el-2024">G1: Precio Promedio del GNV en el 2024</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#g2-municipios-con-mas-ventas">G2: Municipios con más ventas</a></li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="actividad-2-corte-2">
+<h1><strong>Actividad 2 - Corte 2</strong><a class="headerlink" href="#actividad-2-corte-2" title="Link to this heading">#</a></h1>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">)</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas_bokeh</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">descartes</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>BokehDeprecationWarning: &#39;tile_providers module&#39; was deprecated in Bokeh 3.0.0 and will be removed, use &#39;add_tile directly&#39; instead.
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ruta_gas</span> <span class="o">=</span> <span class="s2">&quot;C:</span><span class="se">\\</span><span class="s2">Users</span><span class="se">\\</span><span class="s2">danie</span><span class="se">\\</span><span class="s2">OneDrive</span><span class="se">\\</span><span class="s2">Documentos</span><span class="se">\\</span><span class="s2">6to semestre</span><span class="se">\\</span><span class="s2">Data Viz</span><span class="se">\\</span><span class="s2">Precios_Gas_MinMinas.csv&quot;</span>
+<span class="n">ruta_shapefile</span> <span class="o">=</span> <span class="s2">&quot;C:</span><span class="se">\\</span><span class="s2">Users</span><span class="se">\\</span><span class="s2">danie</span><span class="se">\\</span><span class="s2">OneDrive</span><span class="se">\\</span><span class="s2">Documentos</span><span class="se">\\</span><span class="s2">6to semestre</span><span class="se">\\</span><span class="s2">Data Viz</span><span class="se">\\</span><span class="s2">MGN_ADM_MPIO_GRAFICO.shp&quot;</span>
+
+
+<span class="n">df_gas</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">ruta_gas</span><span class="p">,</span> <span class="n">sep</span><span class="o">=</span><span class="s1">&#39;,&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;latin-1&#39;</span><span class="p">)</span>
+<span class="n">df_shapefile</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="n">ruta_shapefile</span><span class="p">,)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_gas</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>FECHA_PRECIO</th>
+      <th>ANIO_PRECIO</th>
+      <th>MES_PRECIO</th>
+      <th>DIA_PRECIO</th>
+      <th>DEPARTAMENTO_EDS</th>
+      <th>MUNICIPIO_EDS</th>
+      <th>NOMBRE_COMERCIAL_EDS</th>
+      <th>PRECIO_PROMEDIO_PUBLICADO</th>
+      <th>TIPO_COMBUSTIBLE</th>
+      <th>CODIGO_MUNICIPIO_DANE</th>
+      <th>LATITUD_MUNICIPIO</th>
+      <th>LONGITUD_MUNICIPIO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>2024-2-01</td>
+      <td>2024</td>
+      <td>2</td>
+      <td>1</td>
+      <td>VALLE DEL CAUCA</td>
+      <td>CALI</td>
+      <td>ESTACION DE SERVICIO AVENIDA SUR GAS VEHICULAR</td>
+      <td>2,817</td>
+      <td>GNCV</td>
+      <td>76001</td>
+      <td>3.41369</td>
+      <td>-76.521</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>2025-5-01</td>
+      <td>2025</td>
+      <td>5</td>
+      <td>1</td>
+      <td>ANTIOQUIA</td>
+      <td>MEDELLIN</td>
+      <td>EDS ESSO CASTILLA</td>
+      <td>3,490</td>
+      <td>GNCV</td>
+      <td>5001</td>
+      <td>6.24663</td>
+      <td>-75.581</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>2022-11-01</td>
+      <td>2022</td>
+      <td>11</td>
+      <td>1</td>
+      <td>VALLE DEL CAUCA</td>
+      <td>CALI</td>
+      <td>ESTACION DE SERVICIO EL CAMBIO S.A.S</td>
+      <td>2,287</td>
+      <td>GNCV</td>
+      <td>76001</td>
+      <td>3.41369</td>
+      <td>-76.521</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>2021-1-01</td>
+      <td>2021</td>
+      <td>1</td>
+      <td>1</td>
+      <td>BOGOTA D.C.</td>
+      <td>BOGOTA, D.C.</td>
+      <td>EDS ESSO INDUSTRIAL BOYACA</td>
+      <td>1,729</td>
+      <td>GNCV</td>
+      <td>11001</td>
+      <td>4.64925</td>
+      <td>-74.107</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>2021-3-01</td>
+      <td>2021</td>
+      <td>3</td>
+      <td>1</td>
+      <td>ATLANTICO</td>
+      <td>BARRANQUILLA</td>
+      <td>GAZEL AUTONOMA</td>
+      <td>1,589</td>
+      <td>GNCV</td>
+      <td>8001</td>
+      <td>10.97800</td>
+      <td>-74.815</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_shapefile</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>dpto_ccdgo</th>
+      <th>mpio_ccdgo</th>
+      <th>mpio_cdpmp</th>
+      <th>dpto_cnmbr</th>
+      <th>mpio_cnmbr</th>
+      <th>mpio_crslc</th>
+      <th>mpio_tipo</th>
+      <th>mpio_narea</th>
+      <th>mpio_nano</th>
+      <th>shape_Leng</th>
+      <th>shape_Area</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>05</td>
+      <td>001</td>
+      <td>05001</td>
+      <td>ANTIOQUIA</td>
+      <td>MEDELLÍN</td>
+      <td>1965</td>
+      <td>MUNICIPIO</td>
+      <td>374.834005</td>
+      <td>2024</td>
+      <td>1.035380</td>
+      <td>0.030608</td>
+      <td>POLYGON ((-75.66974 6.3736, -75.66965 6.3736, ...</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>05</td>
+      <td>002</td>
+      <td>05002</td>
+      <td>ANTIOQUIA</td>
+      <td>ABEJORRAL</td>
+      <td>1814</td>
+      <td>MUNICIPIO</td>
+      <td>507.141095</td>
+      <td>2024</td>
+      <td>1.158504</td>
+      <td>0.041384</td>
+      <td>POLYGON ((-75.46938 5.94575, -75.46897 5.94571...</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>05</td>
+      <td>004</td>
+      <td>05004</td>
+      <td>ANTIOQUIA</td>
+      <td>ABRIAQUÍ</td>
+      <td>1912</td>
+      <td>MUNICIPIO</td>
+      <td>296.894050</td>
+      <td>2024</td>
+      <td>0.812183</td>
+      <td>0.024248</td>
+      <td>POLYGON ((-76.08351 6.7505, -76.08325 6.75048,...</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>05</td>
+      <td>021</td>
+      <td>05021</td>
+      <td>ANTIOQUIA</td>
+      <td>ALEJANDRÍA</td>
+      <td>Decreto departamental 304 de 1907</td>
+      <td>MUNICIPIO</td>
+      <td>128.932153</td>
+      <td>2024</td>
+      <td>0.705200</td>
+      <td>0.010535</td>
+      <td>POLYGON ((-75.0332 6.41586, -75.03313 6.41585,...</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>05</td>
+      <td>030</td>
+      <td>05030</td>
+      <td>ANTIOQUIA</td>
+      <td>AMAGÁ</td>
+      <td>1912</td>
+      <td>MUNICIPIO</td>
+      <td>84.132477</td>
+      <td>2024</td>
+      <td>0.445533</td>
+      <td>0.006867</td>
+      <td>POLYGON ((-75.67587 6.08561, -75.6754 6.08491,...</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Columnas del dataframe gas:</span><span class="se">\n</span><span class="si">{</span><span class="n">df_gas</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Columnas del dataframe shapefile:</span><span class="se">\n</span><span class="si">{</span><span class="n">df_shapefile</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Columnas del dataframe gas:
+[&#39;FECHA_PRECIO&#39;, &#39;ANIO_PRECIO&#39;, &#39;MES_PRECIO&#39;, &#39;DIA_PRECIO&#39;, &#39;DEPARTAMENTO_EDS&#39;, &#39;MUNICIPIO_EDS&#39;, &#39;NOMBRE_COMERCIAL_EDS&#39;, &#39;PRECIO_PROMEDIO_PUBLICADO&#39;, &#39;TIPO_COMBUSTIBLE&#39;, &#39;CODIGO_MUNICIPIO_DANE&#39;, &#39;LATITUD_MUNICIPIO&#39;, &#39;LONGITUD_MUNICIPIO&#39;]
+
+Columnas del dataframe shapefile:
+[&#39;dpto_ccdgo&#39;, &#39;mpio_ccdgo&#39;, &#39;mpio_cdpmp&#39;, &#39;dpto_cnmbr&#39;, &#39;mpio_cnmbr&#39;, &#39;mpio_crslc&#39;, &#39;mpio_tipo&#39;, &#39;mpio_narea&#39;, &#39;mpio_nano&#39;, &#39;shape_Leng&#39;, &#39;shape_Area&#39;, &#39;geometry&#39;]
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#Dimensiones de los dataframes</span>
+<span class="n">dimensiones_gas</span> <span class="o">=</span> <span class="n">df_gas</span><span class="o">.</span><span class="n">shape</span>
+<span class="n">dimensiones_shapefile</span> <span class="o">=</span> <span class="n">df_shapefile</span><span class="o">.</span><span class="n">shape</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;El dataframe de gas tiene </span><span class="si">{</span><span class="n">dimensiones_gas</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1"> filas y </span><span class="si">{</span><span class="n">dimensiones_gas</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s1"> columnas.&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;El dataframe de shapefile tiene </span><span class="si">{</span><span class="n">dimensiones_shapefile</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1"> filas y </span><span class="si">{</span><span class="n">dimensiones_shapefile</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s1"> columnas.&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>El dataframe de gas tiene 10864 filas y 12 columnas.
+El dataframe de shapefile tiene 1121 filas y 12 columnas.
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Información general (tipos de datos, valores nulos, etc.)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_gas</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+RangeIndex: 10864 entries, 0 to 10863
+Data columns (total 12 columns):
+ #   Column                     Non-Null Count  Dtype  
+---  ------                     --------------  -----  
+ 0   FECHA_PRECIO               10864 non-null  object 
+ 1   ANIO_PRECIO                10864 non-null  int64  
+ 2   MES_PRECIO                 10864 non-null  int64  
+ 3   DIA_PRECIO                 10864 non-null  int64  
+ 4   DEPARTAMENTO_EDS           10864 non-null  object 
+ 5   MUNICIPIO_EDS              10864 non-null  object 
+ 6   NOMBRE_COMERCIAL_EDS       10864 non-null  object 
+ 7   PRECIO_PROMEDIO_PUBLICADO  10864 non-null  object 
+ 8   TIPO_COMBUSTIBLE           10864 non-null  object 
+ 9   CODIGO_MUNICIPIO_DANE      10864 non-null  int64  
+ 10  LATITUD_MUNICIPIO          10864 non-null  float64
+ 11  LONGITUD_MUNICIPIO         10864 non-null  float64
+dtypes: float64(2), int64(4), object(6)
+memory usage: 1018.6+ KB
+None
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Tipo de dato de la columna &#39;Código Municipio en el Shapefile&#39;</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_shapefile</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+RangeIndex: 1121 entries, 0 to 1120
+Data columns (total 12 columns):
+ #   Column      Non-Null Count  Dtype   
+---  ------      --------------  -----   
+ 0   dpto_ccdgo  1121 non-null   object  
+ 1   mpio_ccdgo  1121 non-null   object  
+ 2   mpio_cdpmp  1121 non-null   object  
+ 3   dpto_cnmbr  1121 non-null   object  
+ 4   mpio_cnmbr  1121 non-null   object  
+ 5   mpio_crslc  1121 non-null   object  
+ 6   mpio_tipo   1121 non-null   object  
+ 7   mpio_narea  1121 non-null   float64 
+ 8   mpio_nano   1121 non-null   int32   
+ 9   shape_Leng  1121 non-null   float64 
+ 10  shape_Area  1121 non-null   float64 
+ 11  geometry    1121 non-null   geometry
+dtypes: float64(3), geometry(1), int32(1), object(7)
+memory usage: 100.8+ KB
+None
+</pre></div>
+</div>
+</div>
+</div>
+<p>Vemos que es necesario aplicar dos trasformaciones para que nuestras visualizaciones y el manejo que les demos nuestros datos funcionen correctamente.</p>
+<ul class="simple">
+<li><p>Debemos convertir la columna <strong>PRECIO_PROMEDIO_PUBLICADO</strong> a entera, para poder tratar esta variable correctamente, ya que actualmente es de tipo object, lo que puede afectar al momento de realizar cálculos</p></li>
+<li><p>La columna <strong>mpio_cdpmp</strong> (la que nos da el código del municipio en el archivo Shapefile) debe ser transformada a una columna de tipo entero, porque nuestro dataset original, <strong>df_gas</strong>, tiene el código cómo un entero. Así, ambas columnas deben coincidir en su naturaleza, para que el merge funcione correctamente.</p></li>
+</ul>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_gas</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>count     10864
+unique     1024
+top       1,799
+freq        368
+Name: PRECIO_PROMEDIO_PUBLICADO, dtype: object
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_gas</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span>
+	<span class="n">df_gas</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]</span>
+	<span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;,&#39;</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">)</span>
+	<span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s1">&#39;int64&#39;</span><span class="p">)</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Nuevo tipo de dato de PRECIO_PROMEDIO_PUBLICADO: </span><span class="si">{</span><span class="n">df_gas</span><span class="p">[</span><span class="s2">&quot;PRECIO_PROMEDIO_PUBLICADO&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+
+<span class="n">df_gas</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Nuevo tipo de dato de PRECIO_PROMEDIO_PUBLICADO: int64
+</pre></div>
+</div>
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>count    10864.000000
+mean      2229.999724
+std        541.298222
+min          0.000000
+25%       1845.000000
+50%       2139.000000
+75%       2519.000000
+max      19719.000000
+Name: PRECIO_PROMEDIO_PUBLICADO, dtype: float64
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Conversión de la columna &#39;mpio_cdpmp&#39; a tipo entero</span>
+<span class="n">df_shapefile</span><span class="p">[</span><span class="s1">&#39;mpio_cdpmp&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">(</span><span class="n">df_shapefile</span><span class="p">[</span><span class="s1">&#39;mpio_cdpmp&#39;</span><span class="p">],</span> <span class="n">errors</span><span class="o">=</span><span class="s1">&#39;coerce&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Tipo de dato de &#39;mpio_cdpmp&#39; después de la conversión: </span><span class="si">{</span><span class="n">df_shapefile</span><span class="p">[</span><span class="s1">&#39;mpio_cdpmp&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Tipo de dato de &#39;mpio_cdpmp&#39; después de la conversión: int64
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#Conteo de faltantes y duplicados en el df de gas</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Número de valores faltantes en cada columna del dataframe de gas:</span><span class="se">\n</span><span class="si">{</span><span class="n">df_gas</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Número de filas duplicadas en el dataframe de gas: </span><span class="si">{</span><span class="n">df_gas</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Número de valores faltantes en cada columna del dataframe de gas:
+FECHA_PRECIO                 0
+ANIO_PRECIO                  0
+MES_PRECIO                   0
+DIA_PRECIO                   0
+DEPARTAMENTO_EDS             0
+MUNICIPIO_EDS                0
+NOMBRE_COMERCIAL_EDS         0
+PRECIO_PROMEDIO_PUBLICADO    0
+TIPO_COMBUSTIBLE             0
+CODIGO_MUNICIPIO_DANE        0
+LATITUD_MUNICIPIO            0
+LONGITUD_MUNICIPIO           0
+dtype: int64
+
+Número de filas duplicadas en el dataframe de gas: 0
+</pre></div>
+</div>
+</div>
+</div>
+<section id="union-de-los-datasets">
+<h2><strong>UNIÓN DE LOS DATASETS</strong><a class="headerlink" href="#union-de-los-datasets" title="Link to this heading">#</a></h2>
+<p>Antes de unir ambos datasets, es necesario extraer las columnas del <strong>df_shapefile</strong>, porque no todas son necesarias, en este caso utilizaremos sólamente 2: mpio_cdpmp y geometry, que nos ayudarán a identificar el municipio y a generar visualizaciones, respectivamente.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">columnas_utiles_shapefile</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;mpio_cdpmp&#39;</span><span class="p">,</span> <span class="s1">&#39;geometry&#39;</span><span class="p">]</span>
+<span class="n">df_shapefile_reducido</span> <span class="o">=</span> <span class="n">df_shapefile</span><span class="p">[</span><span class="n">columnas_utiles_shapefile</span><span class="p">]</span>
+<span class="n">df_shapefile_reducido</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>mpio_cdpmp</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>5001</td>
+      <td>POLYGON ((-75.66974 6.3736, -75.66965 6.3736, ...</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>5002</td>
+      <td>POLYGON ((-75.46938 5.94575, -75.46897 5.94571...</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>5004</td>
+      <td>POLYGON ((-76.08351 6.7505, -76.08325 6.75048,...</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>5021</td>
+      <td>POLYGON ((-75.0332 6.41586, -75.03313 6.41585,...</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>5030</td>
+      <td>POLYGON ((-75.67587 6.08561, -75.6754 6.08491,...</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_geografico</span> <span class="o">=</span> <span class="n">df_gas</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">df_shapefile_reducido</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">&#39;CODIGO_MUNICIPIO_DANE&#39;</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">&#39;mpio_cdpmp&#39;</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span>
+<span class="n">df_geografico</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">GeoDataFrame</span><span class="p">(</span><span class="n">df_geografico</span><span class="p">,</span> <span class="n">geometry</span><span class="o">=</span><span class="s1">&#39;geometry&#39;</span><span class="p">)</span>
+<span class="n">df_geografico</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>FECHA_PRECIO</th>
+      <th>ANIO_PRECIO</th>
+      <th>MES_PRECIO</th>
+      <th>DIA_PRECIO</th>
+      <th>DEPARTAMENTO_EDS</th>
+      <th>MUNICIPIO_EDS</th>
+      <th>NOMBRE_COMERCIAL_EDS</th>
+      <th>PRECIO_PROMEDIO_PUBLICADO</th>
+      <th>TIPO_COMBUSTIBLE</th>
+      <th>CODIGO_MUNICIPIO_DANE</th>
+      <th>LATITUD_MUNICIPIO</th>
+      <th>LONGITUD_MUNICIPIO</th>
+      <th>mpio_cdpmp</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>2024-2-01</td>
+      <td>2024</td>
+      <td>2</td>
+      <td>1</td>
+      <td>VALLE DEL CAUCA</td>
+      <td>CALI</td>
+      <td>ESTACION DE SERVICIO AVENIDA SUR GAS VEHICULAR</td>
+      <td>2817</td>
+      <td>GNCV</td>
+      <td>76001</td>
+      <td>3.41369</td>
+      <td>-76.521</td>
+      <td>76001</td>
+      <td>POLYGON ((-76.59175 3.54688, -76.5914 3.54687,...</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>2025-5-01</td>
+      <td>2025</td>
+      <td>5</td>
+      <td>1</td>
+      <td>ANTIOQUIA</td>
+      <td>MEDELLIN</td>
+      <td>EDS ESSO CASTILLA</td>
+      <td>3490</td>
+      <td>GNCV</td>
+      <td>5001</td>
+      <td>6.24663</td>
+      <td>-75.581</td>
+      <td>5001</td>
+      <td>POLYGON ((-75.66974 6.3736, -75.66965 6.3736, ...</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>2022-11-01</td>
+      <td>2022</td>
+      <td>11</td>
+      <td>1</td>
+      <td>VALLE DEL CAUCA</td>
+      <td>CALI</td>
+      <td>ESTACION DE SERVICIO EL CAMBIO S.A.S</td>
+      <td>2287</td>
+      <td>GNCV</td>
+      <td>76001</td>
+      <td>3.41369</td>
+      <td>-76.521</td>
+      <td>76001</td>
+      <td>POLYGON ((-76.59175 3.54688, -76.5914 3.54687,...</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>2021-1-01</td>
+      <td>2021</td>
+      <td>1</td>
+      <td>1</td>
+      <td>BOGOTA D.C.</td>
+      <td>BOGOTA, D.C.</td>
+      <td>EDS ESSO INDUSTRIAL BOYACA</td>
+      <td>1729</td>
+      <td>GNCV</td>
+      <td>11001</td>
+      <td>4.64925</td>
+      <td>-74.107</td>
+      <td>11001</td>
+      <td>POLYGON ((-74.07059 4.82856, -74.07036 4.82856...</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>2021-3-01</td>
+      <td>2021</td>
+      <td>3</td>
+      <td>1</td>
+      <td>ATLANTICO</td>
+      <td>BARRANQUILLA</td>
+      <td>GAZEL AUTONOMA</td>
+      <td>1589</td>
+      <td>GNCV</td>
+      <td>8001</td>
+      <td>10.97800</td>
+      <td>-74.815</td>
+      <td>8001</td>
+      <td>POLYGON ((-74.84946 11.09778, -74.84938 11.097...</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">df_gas</span><span class="p">[</span><span class="s2">&quot;CODIGO_MUNICIPIO_DANE&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_shapefile_reducido</span><span class="p">[</span><span class="s2">&quot;mpio_cdpmp&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+
+<span class="c1"># Revisar cuántos matches reales hubo</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Total municipios en gas:&quot;</span><span class="p">,</span> <span class="n">df_gas</span><span class="p">[</span><span class="s2">&quot;CODIGO_MUNICIPIO_DANE&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Total municipios en shapefile:&quot;</span><span class="p">,</span> <span class="n">df_shapefile_reducido</span><span class="p">[</span><span class="s2">&quot;mpio_cdpmp&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Total en df_geografico:&quot;</span><span class="p">,</span> <span class="n">df_geografico</span><span class="p">[</span><span class="s2">&quot;mpio_cdpmp&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>int64
+int64
+Total municipios en gas: 90
+Total municipios en shapefile: 1121
+Total en df_geografico: 10864
+</pre></div>
+</div>
+</div>
+</div>
+<p>Visualicemos el mapa de Municipios de Colombia para verificar su nuestro merge funcionó correctamente y usó la columna geometry de la forma adecuada</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># 1. Plot de todos los municipios</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+<span class="n">df_shapefile_reducido</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;lightblue&quot;</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.2</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">&quot;Mapa de municipios de Colombia&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">&quot;off&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/a65c63cf94183aa062a5346f132657486a5046a5c188ce2cfd41b704db08752b.png" src="_images/a65c63cf94183aa062a5346f132657486a5046a5c188ce2cfd41b704db08752b.png" />
+</div>
+</div>
+<section id="g1-precio-promedio-del-gnv-en-el-2024">
+<h3>G1: Precio Promedio del GNV en el 2024<a class="headerlink" href="#g1-precio-promedio-del-gnv-en-el-2024" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># 1. Filtrar solo 2024</span>
+<span class="n">df_gas_2024</span> <span class="o">=</span> <span class="n">df_gas</span><span class="p">[</span><span class="n">df_gas</span><span class="p">[</span><span class="s2">&quot;ANIO_PRECIO&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2024</span><span class="p">]</span>
+
+<span class="c1"># 2. Agrupar por municipio (por si hay varios registros)</span>
+<span class="n">df_gas_2024_prom</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_gas_2024</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">&quot;CODIGO_MUNICIPIO_DANE&quot;</span><span class="p">)[</span><span class="s2">&quot;PRECIO_PROMEDIO_PUBLICADO&quot;</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+    <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+<span class="p">)</span>
+
+<span class="c1"># 3. Unir con el shapefile</span>
+<span class="n">gdf_2024</span> <span class="o">=</span> <span class="n">df_shapefile_reducido</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">df_gas_2024_prom</span><span class="p">,</span>
+    <span class="n">left_on</span><span class="o">=</span><span class="s2">&quot;mpio_cdpmp&quot;</span><span class="p">,</span>        <span class="c1"># columna en shapefile</span>
+    <span class="n">right_on</span><span class="o">=</span><span class="s2">&quot;CODIGO_MUNICIPIO_DANE&quot;</span><span class="p">,</span>   <span class="c1"># columna en dataset de precios</span>
+    <span class="n">how</span><span class="o">=</span><span class="s2">&quot;left&quot;</span>
+<span class="p">)</span>
+
+<span class="c1"># 4. Graficar</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="n">gdf_2024</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">column</span><span class="o">=</span><span class="s2">&quot;PRECIO_PROMEDIO_PUBLICADO&quot;</span><span class="p">,</span>
+    <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;viridis&quot;</span><span class="p">,</span>              <span class="c1"># paleta de colores</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+    <span class="n">legend</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span>
+    <span class="n">missing_kwds</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;lightgrey&quot;</span><span class="p">,</span>    <span class="c1"># color para municipios sin datos</span>
+        <span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;Sin datos&quot;</span>
+    <span class="p">}</span>
+<span class="p">)</span>
+
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">&quot;Precio Promedio de GNV por Municipio - 2024&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">&quot;off&quot;</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/6c03b514c23e90dc4433df3f330eccd45931d530255e6407333a220368b76729.png" src="_images/6c03b514c23e90dc4433df3f330eccd45931d530255e6407333a220368b76729.png" />
+</div>
+</div>
+</section>
+</section>
+</section>
+<section class="tex2jax_ignore mathjax_ignore" id="g2-municipios-con-mas-ventas">
+<h1>G2: Municipios con más ventas<a class="headerlink" href="#g2-municipios-con-mas-ventas" title="Link to this heading">#</a></h1>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">folium</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">folium.plugins</span><span class="w"> </span><span class="kn">import</span> <span class="n">TimeSliderChoropleth</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.cm</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cm</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.colors</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">colors</span>
+
+<span class="c1"># --- 1. Preparamos los datos ---</span>
+<span class="n">df_temp</span> <span class="o">=</span> <span class="n">df_geografico</span><span class="p">[[</span><span class="s1">&#39;CODIGO_MUNICIPIO_DANE&#39;</span><span class="p">,</span> <span class="s1">&#39;ANIO_PRECIO&#39;</span><span class="p">,</span> 
+                         <span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">,</span> <span class="s1">&#39;geometry&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+
+<span class="c1"># 🔹 Opcional: filtra para testear más rápido (ejemplo: Antioquia = código empieza con &quot;05&quot;)</span>
+<span class="c1"># df_temp = df_temp[df_temp[&#39;CODIGO_MUNICIPIO_DANE&#39;].str.startswith(&quot;05&quot;)]</span>
+
+<span class="c1"># 🔹 Simplificamos geometrías para aligerar el GeoJSON</span>
+<span class="n">df_temp</span><span class="p">[</span><span class="s1">&#39;geometry&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_temp</span><span class="p">[</span><span class="s1">&#39;geometry&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">simplify</span><span class="p">(</span><span class="n">tolerance</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">preserve_topology</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Normalizamos colores para el rango de precios</span>
+<span class="n">norm</span> <span class="o">=</span> <span class="n">colors</span><span class="o">.</span><span class="n">Normalize</span><span class="p">(</span>
+    <span class="n">vmin</span><span class="o">=</span><span class="n">df_temp</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span>
+    <span class="n">vmax</span><span class="o">=</span><span class="n">df_temp</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">()</span>
+<span class="p">)</span>
+<span class="n">cmap</span> <span class="o">=</span> <span class="n">cm</span><span class="o">.</span><span class="n">ScalarMappable</span><span class="p">(</span><span class="n">norm</span><span class="o">=</span><span class="n">norm</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;YlOrRd&#39;</span><span class="p">)</span>
+
+<span class="c1"># --- 2. Convertimos a GeoJSON ---</span>
+<span class="n">gdf_json</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">df_temp</span><span class="o">.</span><span class="n">to_json</span><span class="p">())</span>
+
+<span class="c1"># --- 3. Creamos el styledict (municipio → año → estilo) ---</span>
+<span class="n">styledict</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">feature</span> <span class="ow">in</span> <span class="n">gdf_json</span><span class="p">[</span><span class="s1">&#39;features&#39;</span><span class="p">]:</span>
+    <span class="n">muni_id</span> <span class="o">=</span> <span class="n">feature</span><span class="p">[</span><span class="s1">&#39;properties&#39;</span><span class="p">][</span><span class="s1">&#39;CODIGO_MUNICIPIO_DANE&#39;</span><span class="p">]</span>
+    <span class="n">styledict</span><span class="p">[</span><span class="n">muni_id</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+    
+    <span class="n">subset</span> <span class="o">=</span> <span class="n">df_temp</span><span class="p">[</span><span class="n">df_temp</span><span class="p">[</span><span class="s1">&#39;CODIGO_MUNICIPIO_DANE&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">muni_id</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">subset</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+        <span class="n">year</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;ANIO_PRECIO&#39;</span><span class="p">]))</span>
+        <span class="n">color</span> <span class="o">=</span> <span class="n">colors</span><span class="o">.</span><span class="n">to_hex</span><span class="p">(</span><span class="n">cmap</span><span class="o">.</span><span class="n">to_rgba</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;PRECIO_PROMEDIO_PUBLICADO&#39;</span><span class="p">]))</span>
+        <span class="n">styledict</span><span class="p">[</span><span class="n">muni_id</span><span class="p">][</span><span class="n">year</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;black&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;opacity&quot;</span><span class="p">:</span> <span class="mf">0.2</span><span class="p">,</span>
+            <span class="s2">&quot;fillColor&quot;</span><span class="p">:</span> <span class="n">color</span><span class="p">,</span>
+            <span class="s2">&quot;fillOpacity&quot;</span><span class="p">:</span> <span class="mf">0.7</span>
+        <span class="p">}</span>
+
+<span class="c1"># --- 4. Creamos el mapa ---</span>
+<span class="n">m</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mf">4.6</span><span class="p">,</span> <span class="o">-</span><span class="mf">74.1</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">&quot;cartodbpositron&quot;</span><span class="p">)</span>
+
+<span class="n">TimeSliderChoropleth</span><span class="p">(</span>
+    <span class="n">gdf_json</span><span class="p">,</span>
+    <span class="n">styledict</span><span class="o">=</span><span class="n">styledict</span>
+<span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+
+<span class="c1"># --- 5. Guardamos y mostramos ---</span>
+<span class="n">m</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">&quot;mapa_interactivo_gas.html&quot;</span><span class="p">)</span>
+<span class="n">m</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="intro.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Welcome to your Jupyter Book</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#"><strong>Actividad 2 - Corte 2</strong></a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#union-de-los-datasets"><strong>UNIÓN DE LOS DATASETS</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#g1-precio-promedio-del-gnv-en-el-2024">G1: Precio Promedio del GNV en el 2024</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#g2-municipios-con-mas-ventas">G2: Municipios con más ventas</a></li>
+</ul>
+
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By The Jupyter Book Community
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
